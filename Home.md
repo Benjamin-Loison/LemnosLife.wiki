@@ -1,1 +1,1 @@
-Welcome to the AltisCraft wiki!
+For counting lines of code pay attention here not to count `Installation/Updater/unzip.{cpp, h}`.
