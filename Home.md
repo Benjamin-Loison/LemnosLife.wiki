@@ -8,4 +8,4 @@ Logically as the `Installer` contains and calls the `Updater`, which calls the `
 
 The `Shortcut` calls the `Updater`.
 
-So is it to the end-user to calls the `Shortcut`, after having ran the `Installer`? - Can try to answer it by trying empirically current setup process.
+Executing the production `Installer` available to everyone binary doesn't make it disappear and fakely appear as the `Shortcut`, so maybe `Shortcut` isn't used or it's generated from `Updater`, but as it's not in its `ressources.rc`, it definitely doesn't seem used. So let's try without it and see if I can get everything to work.
