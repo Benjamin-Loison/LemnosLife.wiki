@@ -15,5 +15,5 @@ Executing the production `Installer` binary available to everyone doesn't make i
 Pay attention:
 - to commit modifications
 - publish binary
-- add changelogs
 - add reproducibility information and verify it
+- add changelogs
