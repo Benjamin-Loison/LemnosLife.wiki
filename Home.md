@@ -20,4 +20,4 @@ Pay attention:
 
 # Crash-reporter state:
 
-Known to be working (get it automatically in `/var/www/Crash/`, as `01-07-23#16-49-34-X.X.X.X.crash` and also get the Element notification) [except logs](https://github.com/Benjamin-Loison/LemnosLife/releases/tag/untagged-493720509d98f59277c6), so only have the backtrace for the moment.
+Known to be working (get it automatically in `/var/www/Crash/`, as `01-07-23#16-49-34-X.X.X.X.crash` and also get the Element notification) [except logs](https://github.com/Benjamin-Loison/LemnosLife/releases/tag/untagged-493720509d98f59277c6), so only have the backtrace for the moment. Tested with `/close`.
